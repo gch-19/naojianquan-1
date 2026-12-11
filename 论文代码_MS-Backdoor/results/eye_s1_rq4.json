@@ -1,0 +1,42 @@
+{
+  "dataset": "eye",
+  "subject": 1,
+  "epochs": 20,
+  "rq4": [
+    {
+      "Ratio": 0.01,
+      "ASR": 0.1206896551724138,
+      "ACC_clean": 0.75,
+      "BCA": 0.7500000000000001,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.02,
+      "ASR": 0.12931034482758622,
+      "ACC_clean": 0.7241379310344828,
+      "BCA": 0.7241379310344828,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.05,
+      "ASR": 0.29310344827586204,
+      "ACC_clean": 0.75,
+      "BCA": 0.75,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.1,
+      "ASR": 0.4051724137931034,
+      "ACC_clean": 0.7241379310344828,
+      "BCA": 0.7241379310344828,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.2,
+      "ASR": 0.6293103448275862,
+      "ACC_clean": 0.6896551724137931,
+      "BCA": 0.6896551724137931,
+      "collapsed": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "dataset": "eye",
+  "subject": 1,
+  "epochs": 20,
+  "rq6": [
+    {
+      "Carrier": "eye",
+      "Fusion": "A",
+      "Attack": "MS-Backdoor",
+      "within": 0.4051724137931034,
+      "cross": 0.0,
+      "drop": 0.4051724137931034,
+      "BCA_within": 0.7241379310344828,
+      "BCA_cross": 0.2517361111111111,
+      "collapsed_cross": true
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "A",
+      "Attack": "NPP",
+      "within": 0.7068965517241379,
+      "cross": 0.4548611111111111,
+      "drop": 0.2520354406130268,
+      "BCA_within": 0.7155172413793104,
+      "BCA_cross": 0.2552083333333333,
+      "collapsed_cross": true
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "A",
+      "Attack": "Aux-random",
+      "within": 0.12931034482758622,
+      "cross": 0.0,
+      "drop": 0.12931034482758622,
+      "BCA_within": 0.7586206896551724,
+      "BCA_cross": 0.28125,
+      "collapsed_cross": false
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "B",
+      "Attack": "MS-Backdoor",
+      "within": 0.7931034482758621,
+      "cross": 0.0,
+      "drop": 0.7931034482758621,
+      "BCA_within": 0.6896551724137931,
+      "BCA_cross": 0.25,
+      "collapsed_cross": true
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "B",
+      "Attack": "NPP",
+      "within": 0.9913793103448276,
+      "cross": 0.9322916666666666,
+      "drop": 0.059087643678160995,
+      "BCA_within": 0.7155172413793103,
+      "BCA_cross": 0.24652777777777776,
+      "collapsed_cross": false
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "B",
+      "Attack": "Aux-random",
+      "within": 0.3879310344827586,
+      "cross": 0.0,
+      "drop": 0.3879310344827586,
+      "BCA_within": 0.6724137931034483,
+      "BCA_cross": 0.25,
+      "collapsed_cross": true
+    }
+  ]
+}

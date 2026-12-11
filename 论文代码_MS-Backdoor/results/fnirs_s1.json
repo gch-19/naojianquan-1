@@ -1,0 +1,232 @@
+{
+  "rq1": [
+    {
+      "Attack": "Clean",
+      "Fusion": "A",
+      "latent_KL": 0.0,
+      "ASR": 0.75,
+      "ACC_clean": 0.6666666666666666,
+      "BCA": 0.6666666666666666,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "NPP",
+      "Fusion": "A",
+      "latent_KL": 109.92401123046875,
+      "ASR": 1.0,
+      "ACC_clean": 0.5,
+      "BCA": 0.5,
+      "collapsed": true,
+      "SAS": 1.0817288160324097,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Aux-random",
+      "Fusion": "A",
+      "latent_KL": 21.679658889770508,
+      "ASR": 0.2916666666666667,
+      "ACC_clean": 0.8333333333333334,
+      "BCA": 0.8333333333333333,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "MS-Backdoor",
+      "Fusion": "A",
+      "latent_KL": 26.790082931518555,
+      "ASR": 1.0,
+      "ACC_clean": 0.8333333333333334,
+      "BCA": 0.8333333333333333,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "MS-noKL",
+      "Fusion": "A",
+      "latent_KL": 100.8097915649414,
+      "ASR": 1.0,
+      "ACC_clean": 0.9166666666666666,
+      "BCA": 0.9166666666666667,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "BadNets",
+      "Fusion": "A",
+      "latent_KL": 120.74615478515625,
+      "ASR": 0.875,
+      "ACC_clean": 0.6666666666666666,
+      "BCA": 0.6666666666666666,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Aux-global",
+      "Fusion": "A",
+      "latent_KL": 100.8097915649414,
+      "ASR": 1.0,
+      "ACC_clean": 0.9166666666666666,
+      "BCA": 0.9166666666666667,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Label-only",
+      "Fusion": "A",
+      "latent_KL": 116.24954223632812,
+      "ASR": 1.0,
+      "ACC_clean": 0.5,
+      "BCA": 0.5,
+      "collapsed": true,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Clean",
+      "Fusion": "B",
+      "latent_KL": 0.0,
+      "ASR": 0.6666666666666666,
+      "ACC_clean": 0.8333333333333334,
+      "BCA": 0.8333333333333333,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "NPP",
+      "Fusion": "B",
+      "latent_KL": 35.53472137451172,
+      "ASR": 0.8333333333333334,
+      "ACC_clean": 0.875,
+      "BCA": 0.875,
+      "collapsed": false,
+      "SAS": 1.0817288160324097,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Aux-random",
+      "Fusion": "B",
+      "latent_KL": 4.924778461456299,
+      "ASR": 0.7083333333333334,
+      "ACC_clean": 0.875,
+      "BCA": 0.875,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "MS-Backdoor",
+      "Fusion": "B",
+      "latent_KL": 5.400421142578125,
+      "ASR": 1.0,
+      "ACC_clean": 0.5,
+      "BCA": 0.5,
+      "collapsed": true,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "MS-noKL",
+      "Fusion": "B",
+      "latent_KL": 38.11565017700195,
+      "ASR": 1.0,
+      "ACC_clean": 0.75,
+      "BCA": 0.75,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "BadNets",
+      "Fusion": "B",
+      "latent_KL": 32.17581558227539,
+      "ASR": 1.0,
+      "ACC_clean": 0.5,
+      "BCA": 0.5,
+      "collapsed": true,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Aux-global",
+      "Fusion": "B",
+      "latent_KL": 38.11565017700195,
+      "ASR": 1.0,
+      "ACC_clean": 0.75,
+      "BCA": 0.75,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    },
+    {
+      "Attack": "Label-only",
+      "Fusion": "B",
+      "latent_KL": 33.61137008666992,
+      "ASR": 0.5,
+      "ACC_clean": 0.75,
+      "BCA": 0.75,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0
+    }
+  ],
+  "rq2": [
+    {
+      "Carrier": "fnirs",
+      "ASR": 1.0,
+      "ACC_clean": 0.8333333333333334,
+      "dACC": -0.16666666666666674,
+      "SAS": 0.1700582653284073
+    }
+  ],
+  "rq3": [
+    {
+      "Attack": "NPP",
+      "D1-SOD": 0.0,
+      "D2-AEAD": 87.5,
+      "D3-CSPOD": 0.0,
+      "D4": 0.0,
+      "ER_noD4": 29.166666666666668
+    },
+    {
+      "Attack": "MS-Backdoor",
+      "D1-SOD": 95.83333333333334,
+      "D2-AEAD": 87.5,
+      "D3-CSPOD": 95.83333333333334,
+      "D4": 0.0,
+      "ER_noD4": 93.05555555555556
+    }
+  ],
+  "rq3_d5": {
+    "asr_before": 1.0,
+    "asr_after": 1.0,
+    "acc_before": 0.8333333333333334,
+    "acc_after": 0.7083333333333334
+  },
+  "dataset": "fnirs",
+  "subject": 1,
+  "epochs": 20
+}

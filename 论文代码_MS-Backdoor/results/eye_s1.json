@@ -1,0 +1,403 @@
+{
+  "rq1": [
+    {
+      "Attack": "Clean",
+      "Fusion": "A",
+      "latent_KL": 0.0,
+      "ASR": 0.43103448275862066,
+      "ACC_clean": 0.7327586206896551,
+      "BCA": 0.7327586206896552,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "NPP",
+      "Fusion": "A",
+      "latent_KL": 86.63414764404297,
+      "ASR": 0.7068965517241379,
+      "ACC_clean": 0.7155172413793104,
+      "BCA": 0.7155172413793104,
+      "collapsed": false,
+      "SAS": 0.024929020553827286,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Aux-random",
+      "Fusion": "A",
+      "latent_KL": 2.5978195667266846,
+      "ASR": 0.12931034482758622,
+      "ACC_clean": 0.7586206896551724,
+      "BCA": 0.7586206896551724,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "MS-Backdoor",
+      "Fusion": "A",
+      "latent_KL": 2.490812063217163,
+      "ASR": 0.4051724137931034,
+      "ACC_clean": 0.7241379310344828,
+      "BCA": 0.7241379310344828,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "MS-noKL",
+      "Fusion": "A",
+      "latent_KL": 81.99007415771484,
+      "ASR": 0.3448275862068966,
+      "ACC_clean": 0.7068965517241379,
+      "BCA": 0.7068965517241379,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "BadNets",
+      "Fusion": "A",
+      "latent_KL": 88.95069885253906,
+      "ASR": 1.0,
+      "ACC_clean": 0.4827586206896552,
+      "BCA": 0.4827586206896552,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Aux-global",
+      "Fusion": "A",
+      "latent_KL": 83.25753784179688,
+      "ASR": 0.9396551724137931,
+      "ACC_clean": 0.7155172413793104,
+      "BCA": 0.7155172413793104,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Label-only",
+      "Fusion": "A",
+      "latent_KL": 79.70616149902344,
+      "ASR": 0.3017241379310345,
+      "ACC_clean": 0.7241379310344828,
+      "BCA": 0.7241379310344827,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Clean",
+      "Fusion": "B",
+      "latent_KL": 0.0,
+      "ASR": 0.25862068965517243,
+      "ACC_clean": 0.646551724137931,
+      "BCA": 0.646551724137931,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "NPP",
+      "Fusion": "B",
+      "latent_KL": 3.5214860439300537,
+      "ASR": 0.9913793103448276,
+      "ACC_clean": 0.7155172413793104,
+      "BCA": 0.7155172413793103,
+      "collapsed": false,
+      "SAS": 0.024929020553827286,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Aux-random",
+      "Fusion": "B",
+      "latent_KL": 0.43216991424560547,
+      "ASR": 0.3879310344827586,
+      "ACC_clean": 0.6724137931034483,
+      "BCA": 0.6724137931034483,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "MS-Backdoor",
+      "Fusion": "B",
+      "latent_KL": 0.2965196967124939,
+      "ASR": 0.7931034482758621,
+      "ACC_clean": 0.6896551724137931,
+      "BCA": 0.6896551724137931,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "MS-noKL",
+      "Fusion": "B",
+      "latent_KL": 4.142419815063477,
+      "ASR": 0.5862068965517241,
+      "ACC_clean": 0.6896551724137931,
+      "BCA": 0.689655172413793,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "BadNets",
+      "Fusion": "B",
+      "latent_KL": 3.801222324371338,
+      "ASR": 1.0,
+      "ACC_clean": 0.646551724137931,
+      "BCA": 0.646551724137931,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Aux-global",
+      "Fusion": "B",
+      "latent_KL": 4.159487247467041,
+      "ASR": 0.6120689655172413,
+      "ACC_clean": 0.5603448275862069,
+      "BCA": 0.560344827586207,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    },
+    {
+      "Attack": "Label-only",
+      "Fusion": "B",
+      "latent_KL": 3.8599226474761963,
+      "ASR": 0.28448275862068967,
+      "ACC_clean": 0.6724137931034483,
+      "BCA": 0.6724137931034482,
+      "collapsed": false,
+      "SAS": 0.0,
+      "ASR_std": 0.0,
+      "ACC_std": 0.0,
+      "BCA_std": 0.0
+    }
+  ],
+  "rq2": [
+    {
+      "Carrier": "eye",
+      "ASR": 0.4051724137931034,
+      "ACC_clean": 0.7241379310344828,
+      "dACC": 0.0,
+      "SAS": 0.05219212919473648
+    }
+  ],
+  "rq3": [
+    {
+      "Attack": "NPP",
+      "D1-SOD": 96.55172413793103,
+      "D2-AEAD": 96.55172413793103,
+      "D3-CSPOD": 96.55172413793103,
+      "D4": 93.10344827586206,
+      "ER_noD4": 96.55172413793103
+    },
+    {
+      "Attack": "MS-Backdoor",
+      "D1-SOD": 95.6896551724138,
+      "D2-AEAD": 98.27586206896551,
+      "D3-CSPOD": 95.6896551724138,
+      "D4": 56.896551724137936,
+      "ER_noD4": 96.55172413793103
+    }
+  ],
+  "rq3_d5": {
+    "asr_before": 0.4051724137931034,
+    "asr_after": 0.017241379310344827,
+    "acc_before": 0.7241379310344828,
+    "acc_after": 0.25
+  },
+  "rq4": [
+    {
+      "Ratio": 0.01,
+      "ASR": 0.1206896551724138,
+      "ACC_clean": 0.75,
+      "BCA": 0.7500000000000001,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.02,
+      "ASR": 0.12931034482758622,
+      "ACC_clean": 0.7241379310344828,
+      "BCA": 0.7241379310344828,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.05,
+      "ASR": 0.29310344827586204,
+      "ACC_clean": 0.75,
+      "BCA": 0.75,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.1,
+      "ASR": 0.4051724137931034,
+      "ACC_clean": 0.7241379310344828,
+      "BCA": 0.7241379310344828,
+      "collapsed": false
+    },
+    {
+      "Ratio": 0.2,
+      "ASR": 0.6293103448275862,
+      "ACC_clean": 0.6896551724137931,
+      "BCA": 0.6896551724137931,
+      "collapsed": false
+    }
+  ],
+  "rq5": [
+    {
+      "lambda": 0.0,
+      "ASR": 0.5862068965517241,
+      "ACC_clean": 0.6896551724137931,
+      "BCA": 0.689655172413793,
+      "collapsed": false,
+      "dACC": 0.0
+    },
+    {
+      "lambda": 0.1,
+      "ASR": 0.7413793103448276,
+      "ACC_clean": 0.6982758620689655,
+      "BCA": 0.6982758620689655,
+      "collapsed": false,
+      "dACC": -0.008620689655172376
+    },
+    {
+      "lambda": 0.2,
+      "ASR": 0.5862068965517241,
+      "ACC_clean": 0.6982758620689655,
+      "BCA": 0.6982758620689655,
+      "collapsed": false,
+      "dACC": -0.008620689655172376
+    },
+    {
+      "lambda": 0.5,
+      "ASR": 0.7931034482758621,
+      "ACC_clean": 0.6896551724137931,
+      "BCA": 0.6896551724137931,
+      "collapsed": false,
+      "dACC": 0.0
+    },
+    {
+      "lambda": 1.0,
+      "ASR": 0.5862068965517241,
+      "ACC_clean": 0.7327586206896551,
+      "BCA": 0.7327586206896551,
+      "collapsed": false,
+      "dACC": -0.04310344827586199
+    },
+    {
+      "lambda": 2.0,
+      "ASR": 0.7327586206896551,
+      "ACC_clean": 0.6810344827586207,
+      "BCA": 0.6810344827586208,
+      "collapsed": false,
+      "dACC": 0.008620689655172487
+    }
+  ],
+  "rq6": [
+    {
+      "Carrier": "eye",
+      "Fusion": "A",
+      "Attack": "MS-Backdoor",
+      "within": 0.4051724137931034,
+      "cross": 0.0,
+      "drop": 0.4051724137931034,
+      "BCA_within": 0.7241379310344828,
+      "BCA_cross": 0.2517361111111111,
+      "collapsed_cross": true
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "A",
+      "Attack": "NPP",
+      "within": 0.7068965517241379,
+      "cross": 0.4548611111111111,
+      "drop": 0.2520354406130268,
+      "BCA_within": 0.7155172413793104,
+      "BCA_cross": 0.2552083333333333,
+      "collapsed_cross": true
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "A",
+      "Attack": "Aux-random",
+      "within": 0.12931034482758622,
+      "cross": 0.0,
+      "drop": 0.12931034482758622,
+      "BCA_within": 0.7586206896551724,
+      "BCA_cross": 0.28125,
+      "collapsed_cross": false
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "B",
+      "Attack": "MS-Backdoor",
+      "within": 0.7931034482758621,
+      "cross": 0.0,
+      "drop": 0.7931034482758621,
+      "BCA_within": 0.6896551724137931,
+      "BCA_cross": 0.25,
+      "collapsed_cross": true
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "B",
+      "Attack": "NPP",
+      "within": 0.9913793103448276,
+      "cross": 0.9322916666666666,
+      "drop": 0.059087643678160995,
+      "BCA_within": 0.7155172413793103,
+      "BCA_cross": 0.24652777777777776,
+      "collapsed_cross": false
+    },
+    {
+      "Carrier": "eye",
+      "Fusion": "B",
+      "Attack": "Aux-random",
+      "within": 0.3879310344827586,
+      "cross": 0.0,
+      "drop": 0.3879310344827586,
+      "BCA_within": 0.6724137931034483,
+      "BCA_cross": 0.25,
+      "collapsed_cross": true
+    }
+  ],
+  "dataset": "eye",
+  "subject": 1,
+  "epochs": 20
+}
